@@ -1,0 +1,10 @@
+object FormMain: TFormMain
+  Left = 380
+  Top = 180
+  Width = 940
+  Height = 640
+  Caption = 'NF-e XML para PDF'
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  Position = poScreenCenter
+end
